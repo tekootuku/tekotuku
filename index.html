@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TEKO TUKU | Toko Komputer & Aksesoris</title>
+  <meta name="description" content="Toko komputer dan aksesoris: RAM, SSD, printer, router, dan perlengkapan komputer lainnya. Pesan mudah lewat WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TEKO TUKU | Toko Komputer & Aksesoris">
+  <meta property="og:description" content="Toko komputer dan aksesoris: RAM, SSD, printer, router, dan perlengkapan komputer lainnya. Pesan mudah lewat WhatsApp.">
+  <meta name="theme-color" content="#ffd60a">
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css?v=15">
+  <script src="error-handler.js"></script>
+</head>
+<body class="home">
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/logo-96.jpg" alt="Logo TEKO TUKU" width="40" height="40"><span>TEKO <b>TUKU</b><small>Komputer &amp; Aksesoris</small></span></a>
+      <nav id="main-nav" aria-label="Menu utama"><a class="active" aria-current="page" href="index.html">Beranda</a><a href="produk.html">Produk</a><a href="tentang.html">Tentang</a></nav>
+      <div class="nav-right">
+        <button type="button" class="cart-button" onclick="toggleCart()" aria-expanded="false" aria-controls="cart-panel">Keranjang <span id="cart-count">0</span></button>
+        <button type="button" class="menu-toggle" onclick="toggleMenu()" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero3">
+      <div class="container hero3-grid">
+        <div class="hero3-copy">
+          <span class="badge"><i></i>Buka &amp; siap melayani</span>
+          <h1>Upgrade komputermu tanpa ribet.</h1>
+          <p>RAM, SSD, printer, router, dan aksesoris pilihan dengan harga jelas. Cari produk, pilih, lalu pesan langsung lewat WhatsApp.</p>
+          <form class="hero-search" action="produk.html" method="get"><input name="q" placeholder="Cari RAM, SSD, printer…" aria-label="Cari produk" autocomplete="off"><button class="primary-btn pill-btn" type="submit">Cari</button></form>
+          <div class="quick">Populer: <a href="produk.html?q=RAM">RAM</a><a href="produk.html?q=SSD">SSD</a><a href="produk.html?q=Printer">Printer</a><a href="produk.html?q=Router">Router</a></div>
+        </div>
+        <div class="bento">
+          <div class="b b-logo"><div class="logo-orb"><img src="assets/banner-logo-640.jpg" alt="Logo TEKO TUKU" width="640" height="640" decoding="async" fetchpriority="high"></div></div>
+          <div class="b b-chat"><div class="bub">Halo, mau pesan SSD 512GB</div><div class="bub me">Siap! Kami bantu proses</div><small>Pesan via WhatsApp</small></div>
+          <div class="b b-cats"><b>Yang kami jual</b><div><span>RAM</span><span>SSD</span><span>Printer</span><span>Router</span><span>Aksesoris</span></div></div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="container cat-section hidden" id="category-section">
+      <div class="section-heading"><div><h2>Belanja per kategori</h2></div></div>
+      <div class="cat-grid" id="category-tiles"></div>
+    </section>
+
+    <section class="container shop-section" id="produk">
+      <div class="section-heading"><div><h2>Produk pilihan</h2></div><p>Beberapa produk yang paling dicari.</p></div>
+      <div id="product-grid" class="product-grid" data-limit="4"></div>
+      <div class="center-actions"><a class="primary-btn" href="produk.html">Lihat semua produk</a></div>
+    </section>
+
+    <section class="container steps">
+      <div class="section-heading"><div><h2>Belanja dalam 3 langkah</h2></div></div>
+      <div class="steps-grid">
+        <article><b>1</b><h3>Pilih produk</h3><p>Telusuri produk, lihat foto dan harganya.</p></article>
+        <article><b>2</b><h3>Masukkan keranjang</h3><p>Atur jumlah, total otomatis dihitung.</p></article>
+        <article><b>3</b><h3>Kirim via WhatsApp</h3><p>Pesananmu terkirim ke kami, tinggal konfirmasi.</p></article>
+      </div>
+    </section>
+
+    <section class="container"><div class="cta-band"><div><h2>Bingung pilih produk?<br>Tanya langsung ke kami.</h2><p>Ceritakan kebutuhanmu, kami bantu pilihkan yang paling cocok.</p></div><a class="primary-btn pill-btn" data-wa="Halo TEKO TUKU, saya ingin bertanya." href="#">Chat WhatsApp</a></div></section>
+  </main>
+
+  <footer><div class="container footer-inner"><b>TEKO TUKU</b><span>© <span id="year"></span> TEKO TUKU. Semua hak dilindungi.</span></div></footer>
+
+  <div id="product-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="detail-name" onclick="if(event.target===this)closeProduct()">
+    <div class="product-modal">
+      <button type="button" class="modal-close" id="detail-close" onclick="closeProduct()" aria-label="Tutup">✕</button>
+      <div class="detail-image" id="detail-image"></div>
+      <div class="detail-body">
+        <span class="product-category" id="detail-category"></span>
+        <h3 id="detail-name"></h3>
+        <div class="price" id="detail-price"></div>
+        <p id="detail-description"></p>
+        <button type="button" class="primary-btn full" id="detail-add">+ Keranjang</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="cart-panel" class="cart-panel hidden" role="dialog" aria-label="Keranjang belanja">
+    <div class="cart-head"><h3>Keranjang belanja</h3><button type="button" onclick="toggleCart()" aria-label="Tutup keranjang">✕</button></div>
+    <div id="cart-items"></div>
+    <div class="cart-total"><span>Total</span><b id="cart-total">Rp0</b></div>
+    <button type="button" class="primary-btn full" onclick="checkoutWhatsApp()">Pesan via WhatsApp</button>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="products-data.js?v=11"></script>
+  <script src="script.js?v=11"></script>
+</body>
+</html>

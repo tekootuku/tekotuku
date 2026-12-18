@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produk | TEKO TUKU</title>
+  <meta name="description" content="Daftar produk TEKO TUKU: RAM, SSD, printer, router, dan aksesoris komputer.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Produk | TEKO TUKU">
+  <meta property="og:description" content="Daftar produk TEKO TUKU: RAM, SSD, printer, router, dan aksesoris komputer.">
+  <meta name="theme-color" content="#ffd60a">
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css?v=22">
+  <script src="error-handler.js"></script>
+</head>
+<body class="ui">
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/logo-96.jpg" alt="Logo TEKO TUKU" width="40" height="40"><span>TEKO <b>TUKU</b><small>Komputer &amp; Aksesoris</small></span></a>
+      <nav id="main-nav" aria-label="Menu utama"><a href="index.html">Beranda</a><a class="active" aria-current="page" href="produk.html">Produk</a><a href="tentang.html">Tentang</a></nav>
+      <div class="nav-right">
+        <button type="button" class="cart-button" onclick="toggleCart()" aria-expanded="false" aria-controls="cart-panel">Keranjang <span id="cart-count">0</span></button>
+        <button type="button" class="menu-toggle" onclick="toggleMenu()" aria-expanded="false" aria-controls="main-nav" aria-label="Buka menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="container shop-section">
+      <div class="section-heading"><div><h2>Semua produk</h2></div><p>Pilih produk yang kamu butuhkan.</p></div>
+      <div class="toolbar">
+        <input id="search-input" type="search" placeholder="Cari nama produk..." aria-label="Cari produk" oninput="renderProducts()">
+        <select id="category-filter" aria-label="Filter kategori" onchange="renderProducts()"><option value="Semua">Semua kategori</option></select>
+      </div>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><b>TEKO TUKU</b><span>© <span id="year"></span> TEKO TUKU. Semua hak dilindungi.</span></div></footer>
+
+  <div id="product-modal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="detail-name" onclick="if(event.target===this)closeProduct()">
+    <div class="product-modal">
+      <button type="button" class="modal-close" id="detail-close" onclick="closeProduct()" aria-label="Tutup">✕</button>
+      <div class="detail-image" id="detail-image"></div>
+      <div class="detail-body">
+        <span class="product-category" id="detail-category"></span>
+        <h3 id="detail-name"></h3>
+        <div class="price" id="detail-price"></div>
+        <p id="detail-description"></p>
+        <button type="button" class="primary-btn full" id="detail-add">+ Keranjang</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="cart-panel" class="cart-panel hidden" role="dialog" aria-label="Keranjang belanja">
+    <div class="cart-head"><h3>Keranjang belanja</h3><button type="button" onclick="toggleCart()" aria-label="Tutup keranjang">✕</button></div>
+    <div id="cart-items"></div>
+    <div class="cart-total"><span>Total</span><b id="cart-total">Rp0</b></div>
+    <button type="button" class="primary-btn full" onclick="checkoutWhatsApp()">Pesan via WhatsApp</button>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="products-data.js?v=11"></script>
+  <script src="script.js?v=22"></script>
+</body>
+</html>
