@@ -1,0 +1,90 @@
+/* TEKO TUKU — halaman produk dan tentang */
+.home.subpage {
+  --ink: #202124;
+  --muted: #68707b;
+  --line: #e6e8ec;
+  --yellow: #ffce18;
+  --paper: #fff;
+  background: #f6f7f9;
+  color: var(--ink);
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+.home.subpage h1, .home.subpage h2, .home.subpage h3,
+.home.subpage input, .home.subpage select, .home.subpage textarea,
+.home.subpage button {
+  font-family: 'DM Sans', Arial, sans-serif;
+}
+.home.subpage .shop-section { padding: 32px 0 64px; }
+.home.subpage .section-heading { margin-bottom: 18px; }
+.home.subpage .section-heading h2, .home.subpage .about-inner h2 {
+  font-size: clamp(24px, 2.6vw, 34px);
+  line-height: 1.2;
+  letter-spacing: -.035em;
+  font-weight: 700;
+  margin: 0;
+}
+.home.subpage .section-heading p { color: var(--muted); }
+.home.subpage .toolbar {
+  display: flex;
+  gap: 12px;
+  padding: 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+.home.subpage .toolbar input, .home.subpage .toolbar select,
+.home.subpage .feedback-form input, .home.subpage .feedback-form textarea {
+  min-width: 0;
+  border: 1px solid #dfe2e7;
+  background: #f6f7f9;
+  border-radius: 9px;
+  padding: 12px 14px;
+  font-size: 15px;
+  color: var(--ink);
+}
+.home.subpage .toolbar input:focus, .home.subpage .toolbar select:focus,
+.home.subpage .feedback-form input:focus, .home.subpage .feedback-form textarea:focus {
+  border-color: #b18b00;
+  outline: 2px solid #ffce1840;
+}
+.home.subpage .about-section { background: transparent; padding: 28px 0 0; }
+.home.subpage .about-inner {
+  background: #ffce18;
+  border-radius: 20px;
+  padding: clamp(24px, 4vw, 48px);
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 24px;
+  align-items: start;
+}
+.home.subpage .about-inner p { color: #34302a; line-height: 1.7; }
+.home.subpage .about-inner .primary-btn {
+  display: inline-flex;
+  background: #202124;
+  color: #fff;
+  margin-top: 18px;
+  padding: 12px 18px;
+}
+.home.subpage .profile-section, .home.subpage .feedback-section { padding: 32px 0; }
+.home.subpage .profile-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.home.subpage .profile-card, .home.subpage .feedback-form {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+}
+.home.subpage .profile-card h3 { font-size: 18px; margin: 0 0 8px; }
+.home.subpage .profile-card p { color: var(--muted); }
+.home.subpage .feedback-form { max-width: 720px; }
+.home.subpage footer { background: #fff; border-top: 1px solid var(--line); }
+@media (max-width: 850px) {
+  .home.subpage .profile-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .home.subpage .shop-section { padding: 20px 0 40px; }
+  .home.subpage .toolbar { flex-direction: column; padding: 10px; }
+  .home.subpage .section-heading { align-items: start; flex-direction: column; gap: 4px; }
+  .home.subpage .about-inner { grid-template-columns: 1fr; gap: 12px; }
+  .home.subpage .profile-section, .home.subpage .feedback-section { padding: 22px 0; }
+}

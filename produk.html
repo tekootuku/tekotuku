@@ -12,15 +12,22 @@
   <link rel="icon" type="image/png" href="assets/favicon-64.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;display=swap">
   <link rel="stylesheet" href="style.css?v=23">
   <link rel="stylesheet" href="storefront.css?v=1">
+  <link rel="stylesheet" href="home.css?v=3">
+  <link rel="stylesheet" href="subpages.css?v=1">
   <script src="error-handler.js"></script>
 </head>
-<body class="ui">
+<body class="home subpage">
   <header class="site-header">
     <div class="container nav">
       <a class="brand" href="index.html"><img class="brand-mark" src="assets/logo-96.jpg" alt="Logo TEKO TUKU" width="40" height="40"><span>TEKO <b>TUKU</b><small>Komputer &amp; Aksesoris</small></span></a>
+      <form class="header-search" action="produk.html" method="get" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+        <input name="q" placeholder="Cari produk, merek, atau kategori" aria-label="Cari produk" autocomplete="off">
+        <button type="submit">Cari</button>
+      </form>
       <nav id="main-nav" aria-label="Menu utama"><a href="index.html">Beranda</a><a class="active" aria-current="page" href="produk.html">Produk</a><a href="tentang.html">Tentang</a></nav>
       <div class="nav-right">
         <button type="button" class="cart-button" onclick="toggleCart()" aria-expanded="false" aria-controls="cart-panel">Keranjang <span id="cart-count">0</span></button>
