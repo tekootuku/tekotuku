@@ -90,16 +90,16 @@ function showLogin(msg) {
   show("login-view");
   setStatus(msg || "", msg ? "error" : "");
   $("password").value = "";
-  $("password").focus();
+  $("username").focus();
 }
 
 /* ---------- Login ---------- */
 $("login-form").addEventListener("submit", async e => {
   e.preventDefault();
   if (busy) return;
-  setBusy(true); setStatus("Memeriksa password…", "info");
+  setBusy(true); setStatus("Memeriksa akun…", "info");
   try {
-    const r = await api({ action: "login", password: $("password").value });
+    const r = await api({ action: "login", username: $("username").value.trim(), password: $("password").value });
     token = r.token;
     try { sessionStorage.setItem(TOKEN_KEY, token); } catch (err) { /* abaikan */ }
     $("password").value = "";
