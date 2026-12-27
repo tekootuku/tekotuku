@@ -425,15 +425,29 @@
   box-shadow: none;
 }
 
-/* Hilangkan putih pada logo JPG di atas panel kuning */
+/* Logo identitas toko: rata tengah dan menyatu dengan panel */
+.adm-body .login-brand-panel {
+  justify-content: center;
+  text-align: center;
+}
+
+.adm-body .login-brand-content {
+  width: 100%;
+  text-align: center;
+}
+
 .adm-body .login-brand-content img {
+  display: block;
   width: 120px;
   height: 120px;
+  object-fit: contain;
+  margin: 0 auto 24px;
+  padding: 0;
   border: 0;
   border-radius: 50%;
-  outline: 2px solid #000000;
+  outline: 2px solid #222;
   outline-offset: 5px;
-  background: #ffffff;
-  mix-blend-mode: multiply;
+  background: #fff;
+  mix-blend-mode: normal;
   box-shadow: none;
 }
