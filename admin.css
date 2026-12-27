@@ -431,9 +431,9 @@
   height: 120px;
   border: 0;
   border-radius: 50%;
-  outline: 2px solid #ffffff;
+  outline: 2px solid #000000;
   outline-offset: 5px;
-  background: transparent;
+  background: #ffffff;
   mix-blend-mode: multiply;
   box-shadow: none;
 }
