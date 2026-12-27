@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="style.css?v=23">
   <link rel="stylesheet" href="storefront.css?v=1">
+  <link rel="stylesheet" href="home.css?v=1">
   <script src="error-handler.js"></script>
 </head>
 <body class="home">
@@ -34,19 +35,21 @@
       <div class="container hero3-grid">
         <div class="hero3-copy">
           <span class="badge"><i></i>Buka &amp; siap melayani</span>
-          <h1>Upgrade komputermu tanpa ribet.</h1>
-          <p>RAM, SSD, printer, router, dan aksesoris pilihan dengan harga jelas. Cari produk, pilih, lalu pesan langsung lewat WhatsApp.</p>
-          <form class="hero-search" action="produk.html" method="get"><input name="q" placeholder="Cari RAM, SSD, printer…" aria-label="Cari produk" autocomplete="off"><button class="primary-btn pill-btn" type="submit">Cari</button></form>
+          <h1>Perlengkapan komputer, <em>lebih mudah dicari.</em></h1>
+          <p>Temukan RAM, SSD, printer, router, dan aksesoris komputer. Pilih produk dan pesan langsung lewat WhatsApp.</p>
+          <form class="hero-search" action="produk.html" method="get">
+            <input name="q" placeholder="Cari produk, misalnya SSD…" aria-label="Cari produk" autocomplete="off">
+            <button class="primary-btn pill-btn" type="submit">Cari produk</button>
+          </form>
           <div class="quick">Populer: <a href="produk.html?q=RAM">RAM</a><a href="produk.html?q=SSD">SSD</a><a href="produk.html?q=Printer">Printer</a><a href="produk.html?q=Router">Router</a></div>
         </div>
-        <div class="bento">
-          <div class="b b-logo"><div class="logo-orb"><img src="assets/banner-logo-640.jpg" alt="Logo TEKO TUKU" width="640" height="640" decoding="async" fetchpriority="high"></div></div>
-          <div class="b b-chat"><div class="bub">Halo, mau pesan SSD 512GB</div><div class="bub me">Siap! Kami bantu proses</div><small>Pesan via WhatsApp</small></div>
-          <div class="b b-cats"><b>Yang kami jual</b><div><span>RAM</span><span>SSD</span><span>Printer</span><span>Router</span><span>Aksesoris</span></div></div>
+        <div class="home-brand-panel">
+          <div class="home-brand-image"><img src="assets/banner-logo-640.jpg" alt="Logo TEKO TUKU" width="640" height="640" fetchpriority="high"></div>
+          <div class="home-brand-caption"><strong>TEKO TUKU</strong><span>Komputer &amp; Aksesoris</span></div>
         </div>
       </div>
     </section>
-    
+
     <section class="container cat-section hidden" id="category-section">
       <div class="section-heading"><div><h2>Belanja per kategori</h2></div></div>
       <div class="cat-grid" id="category-tiles"></div>
@@ -54,7 +57,7 @@
 
     <section class="container shop-section" id="produk">
       <div class="section-heading"><div><h2>Produk pilihan</h2></div><p>Beberapa produk yang paling dicari.</p></div>
-      <div id="product-grid" class="product-grid" data-limit="4"></div>
+      <div id="product-grid" class="product-grid" data-limit="8"></div>
       <div class="center-actions"><a class="primary-btn" href="produk.html">Lihat semua produk</a></div>
     </section>
 
