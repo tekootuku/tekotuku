@@ -424,3 +424,16 @@
   background: transparent;
   box-shadow: none;
 }
+
+/* Hilangkan putih pada logo JPG di atas panel kuning */
+.adm-body .login-brand-content img {
+  width: 120px;
+  height: 120px;
+  border: 0;
+  border-radius: 50%;
+  outline: 2px solid #222;
+  outline-offset: 5px;
+  background: transparent;
+  mix-blend-mode: multiply;
+  box-shadow: none;
+}
