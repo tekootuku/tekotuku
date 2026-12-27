@@ -9,7 +9,7 @@
 // ============================================================
 window.TEKO_DATA = {
   "storeName": "TEKO TUKU",
-  "whatsapp": "6281393332644",
+  "whatsapp": "6282252722491",
   "apiUrl": "https://script.google.com/macros/s/AKfycbwvKIcgFSc_A9pAIi21uDHmkBzGRxp3ZAj9d5iLAVA4Bwt8xjAFhqMdr6K1p7V_2jGdgg/exec",
   "sheetUrl": "https://script.google.com/macros/s/AKfycbwvKIcgFSc_A9pAIi21uDHmkBzGRxp3ZAj9d5iLAVA4Bwt8xjAFhqMdr6K1p7V_2jGdgg/exec",
 
