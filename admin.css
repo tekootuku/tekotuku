@@ -284,3 +284,119 @@
     padding: 16px;
   }
 }
+
+
+/* Login admin desktop */
+.adm-body .adm-login.adm-login-desktop {
+  max-width: 960px;
+  margin: clamp(32px, 8vh, 100px) auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #e2e5e9;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 12px 40px rgba(32, 36, 44, .07);
+}
+
+.adm-body .adm-login-desktop:not(.hidden) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.adm-body .login-form-panel {
+  padding: clamp(32px, 5vw, 64px);
+  align-self: center;
+}
+
+.adm-body .login-eyebrow {
+  display: inline-block;
+  color: #626b78;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+.adm-body .login-form-panel h1 {
+  margin: 14px 0 8px;
+  font-size: clamp(26px, 3vw, 34px);
+}
+
+.adm-body .login-form-panel p {
+  margin: 0 0 26px;
+  color: #626b78;
+  font-size: 14px;
+}
+
+.adm-body .login-form-panel form {
+  gap: 10px;
+}
+
+.adm-body .login-form-panel input {
+  box-sizing: border-box;
+  margin-bottom: 8px;
+  min-height: 48px;
+}
+
+.adm-body .login-form-panel button {
+  min-height: 48px;
+  margin-top: 8px;
+  background: #ffd60a;
+  color: #171717;
+  border: 0;
+  border-radius: 12px;
+  font-weight: 700;
+}
+
+.adm-body .login-brand-panel {
+  display: flex;
+  align-items: center;
+  min-height: 430px;
+  padding: clamp(32px, 5vw, 64px);
+  background: #ffd60a;
+  color: #171717;
+}
+
+.adm-body .login-brand-content img {
+  display: block;
+  width: 88px;
+  height: 88px;
+  object-fit: contain;
+  border-radius: 18px;
+  margin-bottom: 24px;
+}
+
+.adm-body .login-brand-tag {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+.adm-body .login-brand-content h2 {
+  margin: 12px 0;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.15;
+}
+
+.adm-body .login-brand-content p {
+  color: #38311a;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.adm-body .adm-login-desktop.hidden {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .adm-body .adm-login-desktop:not(.hidden) {
+    grid-template-columns: 1fr;
+  }
+
+  .adm-body .login-brand-panel {
+    display: none;
+  }
+
+  .adm-body .login-form-panel {
+    padding: 24px;
+  }
+}
