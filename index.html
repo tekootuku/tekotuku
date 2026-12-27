@@ -12,16 +12,21 @@
   <link rel="icon" type="image/png" href="assets/favicon-64.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="style.css?v=23">
   <link rel="stylesheet" href="storefront.css?v=1">
-  <link rel="stylesheet" href="home.css?v=1">
+  <link rel="stylesheet" href="home.css?v=3">
   <script src="error-handler.js"></script>
 </head>
 <body class="home">
   <header class="site-header">
     <div class="container nav">
       <a class="brand" href="index.html"><img class="brand-mark" src="assets/logo-96.jpg" alt="Logo TEKO TUKU" width="40" height="40"><span>TEKO <b>TUKU</b><small>Komputer &amp; Aksesoris</small></span></a>
+      <form class="header-search" action="produk.html" method="get" role="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>
+        <input name="q" placeholder="Cari produk, merek, atau kategori" aria-label="Cari produk" autocomplete="off">
+        <button type="submit">Cari</button>
+      </form>
       <nav id="main-nav" aria-label="Menu utama"><a class="active" aria-current="page" href="index.html">Beranda</a><a href="produk.html">Produk</a><a href="tentang.html">Tentang</a></nav>
       <div class="nav-right">
         <button type="button" class="cart-button" onclick="toggleCart()" aria-expanded="false" aria-controls="cart-panel">Keranjang <span id="cart-count">0</span></button>
@@ -31,32 +36,25 @@
   </header>
 
   <main>
-    <section class="hero3">
-      <div class="container hero3-grid">
-        <div class="hero3-copy">
-          <span class="badge"><i></i>Buka &amp; siap melayani</span>
-          <h1>Perlengkapan komputer, <em>lebih mudah dicari.</em></h1>
-          <p>Temukan RAM, SSD, printer, router, dan aksesoris komputer. Pilih produk dan pesan langsung lewat WhatsApp.</p>
-          <form class="hero-search" action="produk.html" method="get">
-            <input name="q" placeholder="Cari produk, misalnya SSD…" aria-label="Cari produk" autocomplete="off">
-            <button class="primary-btn pill-btn" type="submit">Cari produk</button>
-          </form>
-          <div class="quick">Populer: <a href="produk.html?q=RAM">RAM</a><a href="produk.html?q=SSD">SSD</a><a href="produk.html?q=Printer">Printer</a><a href="produk.html?q=Router">Router</a></div>
+    <section class="container promo-wrap" aria-label="Selamat datang di TEKO TUKU">
+      <div class="promo-banner">
+        <div class="promo-copy">
+          <span class="promo-label">TEKO TUKU STORE</span>
+          <h1>Komputer &amp; aksesoris<br>untuk kebutuhanmu.</h1>
+          <p>RAM, SSD, printer, router, dan perlengkapan komputer lainnya.</p>
+          <a class="promo-link" href="produk.html">Jelajahi produk <span aria-hidden="true">→</span></a>
         </div>
-        <div class="home-brand-panel">
-          <div class="home-brand-image"><img src="assets/banner-logo-640.jpg" alt="Logo TEKO TUKU" width="640" height="640" fetchpriority="high"></div>
-          <div class="home-brand-caption"><strong>TEKO TUKU</strong><span>Komputer &amp; Aksesoris</span></div>
-        </div>
+        <div class="promo-art"><img src="assets/banner-logo-640.jpg" alt="Logo TEKO TUKU" width="640" height="640" fetchpriority="high"></div>
       </div>
     </section>
 
     <section class="container cat-section hidden" id="category-section">
-      <div class="section-heading"><div><h2>Belanja per kategori</h2></div></div>
+      <div class="section-heading"><div><h2>Kategori produk</h2></div></div>
       <div class="cat-grid" id="category-tiles"></div>
     </section>
 
     <section class="container shop-section" id="produk">
-      <div class="section-heading"><div><h2>Produk pilihan</h2></div><p>Beberapa produk yang paling dicari.</p></div>
+      <div class="section-heading"><div><h2>Produk pilihan</h2><p>Temukan produk pilihan dari toko kami.</p></div><a class="section-link" href="produk.html">Lihat semua →</a></div>
       <div id="product-grid" class="product-grid" data-limit="8"></div>
       <div class="center-actions"><a class="primary-btn" href="produk.html">Lihat semua produk</a></div>
     </section>
